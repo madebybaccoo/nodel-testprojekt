@@ -1,0 +1,56 @@
+:root {
+  --brown: #6b4226;
+  --cream: #f7efe5;
+  --ink: #1f1a17;
+  font-family: system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  padding: 0 24px 24px;
+}
+
+.menu,
+.cart {
+  list-style: none;
+  padding: 0;
+}
+
+.menu li {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5d8c8;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 8px 14px;
+  background: var(--brown);
+  color: white;
+  cursor: pointer;
+}
+
+.order {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+}
+
+@media (max-width: 700px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
